@@ -1,12 +1,12 @@
 {
   "name": "Spring Boot 3.5 & Angular 19",
-  "image": "https://microsoft.com",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/java:1": {
       "version": "17",
       "installMaven": "true"
     },
-    "ghcr.io/devcontainers/features/node:1": {
+    "ghcr.io/devcontainers/features/node:2": {
       "version": "20"
     }
   },
@@ -19,7 +19,7 @@
       ]
     }
   },
-  "forwardPorts":,
+  "forwardPorts":[8080, 4200],
   "portsAttributes": {
     "8080": { "label": "Spring Boot API" },
     "4200": { "label": "Angular UI" }
